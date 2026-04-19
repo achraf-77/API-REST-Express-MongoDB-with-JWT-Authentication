@@ -5,7 +5,6 @@ module.exports = (req, res, next) => {
 
     if (!token) return res.status(401).json({ message: "No token provided" });
 
-    // Ila knti derti 'Bearer ' f Postman, had l-code ghadi i-nqiha
     if (token.startsWith('Bearer ')) {
         token = token.slice(7, token.length).trimLeft();
     }
